@@ -20,10 +20,10 @@
       "Relay Control",
       "SolidWorks"
     ],
-    "githubUrl": "https://github.com/Hirusha2019",
+    "githubUrl": "https://github.com/Hirusha2019/greenhouse-vertex",
     "liveUrl": "",
-    "image": "assets/projects/images/greenhouse.jpg",
-    "video": "assets/projects/videos/greenhouse.mp4",
+    "image": "assets/projects/greenhouse.jpg",
+    "video": "assets/projects/greenhouse.mp4",
     "demoNote": "Live presentation video and system testing clips recorded at Vertex 2025."
   },
   {
@@ -47,10 +47,10 @@
       "SPI MicroSD",
       "Solar Charging"
     ],
-    "githubUrl": "https://github.com/Hirusha2019",
+    "githubUrl": "https://github.com/Hirusha2019/soil-nutrition-mapping-robot",
     "liveUrl": "",
-    "image": "assets/projects/images/soil-rover.jpg",
-    "video": "assets/projects/videos/soil-rover.mp4",
+    "image": "assets/projects/soil-rover.jpg",
+    "video": "assets/projects/soil-rover.mp4",
     "demoNote": "Mechanism simulation and automated sensor insertion test bench recording."
   },
   {
@@ -73,10 +73,10 @@
       "Actuators",
       "C/C++ (Embedded)"
     ],
-    "githubUrl": "https://github.com/Hirusha2019/AgriRemote.git",
+    "githubUrl": "https://github.com/Hirusha2019/agricultural-robot-prototype-INCO",
     "liveUrl": "",
-    "image": "assets/projects/images/agri-robot.jpg",
-    "video": "assets/projects/videos/agri-robot.mp4",
+    "image": "assets/projects/agri-robot.jpg",
+    "video": "assets/projects/agri-robot.mp4",
     "demoNote": "Field testing video demonstrating autonomous seed dispensing and remote override."
   },
   {
@@ -101,10 +101,10 @@
       "Google Firebase",
       "SPI MicroSD"
     ],
-    "githubUrl": "https://github.com/Hirusha2019/WeatherStation",
+    "githubUrl": "https://github.com/Hirusha2019/weather-station",
     "liveUrl": "https://hirusha-weatherstation.web.app/",
-    "image": "assets/projects/images/weather-station.jpg",
-    "video": "assets/projects/videos/weather-station.mp4",
+    "image": "assets/projects/weather-station.jpg",
+    "video": "assets/projects/weather-station.mp4",
     "demoNote": "Live web dashboard deployed and accessible at hirusha-weatherstation.web.app. Real-time telemetry stream synchronized with ESP32 sensor readings."
   },
   {
@@ -129,8 +129,8 @@
     ],
     "githubUrl": "https://github.com/Hirusha2019",
     "liveUrl": "",
-    "image": "assets/projects/images/robotic-arm.jpg",
-    "video": "assets/projects/videos/robotic-arm.mp4",
+    "image": "assets/projects/robotic-arm.jpg",
+    "video": "assets/projects/robotic-arm.mp4",
     "demoNote": "Video clip demonstrating pick-and-place precision and web slider response."
   },
   {
@@ -155,8 +155,8 @@
     ],
     "githubUrl": "https://github.com/Hirusha2019",
     "liveUrl": "",
-    "image": "assets/projects/images/obstacle-car.jpg",
-    "video": "assets/projects/videos/obstacle-car.mp4",
+    "image": "assets/projects/obstacle-car.jpg",
+    "video": "assets/projects/obstacle-car.mp4",
     "demoNote": "Demonstration video of autonomous obstacle steering and manual override."
   }
 ]

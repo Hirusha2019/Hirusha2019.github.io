@@ -329,7 +329,7 @@ void handleEnvironmentalControl(float tempC, int soilMoistureRaw) {
     // Sync JSON packet to Google Firebase
     Firebase.setFloat(fbData, "/greenhouse/sensors/temp", tempC);
 }`,
-        repo: 'https://github.com/Hirusha2019',
+        repo: 'https://github.com/Hirusha2019/greenhouse-vertex',
         demoNote: 'Live presentation video and system testing clips recorded at Vertex 2025.'
     },
     agri_robot: {
@@ -373,7 +373,7 @@ void calculateOdometry(long leftTicks, long rightTicks) {
     prevLeftTicks  = leftTicks;
     prevRightTicks = rightTicks;
 }`,
-        repo: 'https://github.com/Hirusha2019/AgriRemote.git',
+        repo: 'https://github.com/Hirusha2019/agricultural-robot-prototype-INCO',
         demoNote: 'Field testing video demonstrating autonomous seed dispensing and remote override.'
     },
     robotic_arm: {
@@ -459,7 +459,7 @@ void writeTelemetryLog(float temp, float humidity, float pres) {
     Firebase.setFloat(fbData, "/weather/humidity", humidity);
     Firebase.setFloat(fbData, "/weather/pressure", pres);
 }`,
-        repo: 'https://github.com/Hirusha2019/WeatherStation',
+        repo: 'https://github.com/Hirusha2019/weather-station',
         demoNote: 'Live web dashboard deployed and accessible at <a href="https://hirusha-weatherstation.web.app/" target="_blank" style="color:var(--accent); text-decoration:underline; font-weight:600;">hirusha-weatherstation.web.app <i class="fas fa-arrow-up-right-from-square"></i></a>. Real-time telemetry stream synchronized with ESP32 sensor readings.'
     },
     obstacle_car: {
@@ -539,7 +539,7 @@ void deploySoilProbe(uint16_t targetDepth) {
     SerialProbeBus.write((uint8_t*)&pkt, sizeof(pkt));
     waitForProbeAcknowledgment();
 }`,
-        repo: 'https://github.com/Hirusha2019',
+        repo: 'https://github.com/Hirusha2019/soil-nutrition-mapping-robot',
         demoNote: 'Mechanism simulation and automated sensor insertion test bench recording.'
     }
 };
@@ -651,8 +651,8 @@ function renderModal() {
         </tr>
     `).join('');
 
-    const imgSource = data.image || `assets/projects/images/${key.replace('_', '-')}.jpg`;
-    const videoSource = data.video || `assets/projects/videos/${key.replace('_', '-')}.mp4`;
+    const imgSource = data.image || `assets/projects/${key.replace('_', '-')}.jpg`;
+    const videoSource = data.video || `assets/projects/${key.replace('_', '-')}.mp4`;
     const ytEmbed = getYouTubeEmbedUrl(videoSource);
 
     let mediaShowcaseHtml = '';
@@ -680,7 +680,7 @@ function renderModal() {
                  alt="${escapeHtml(data.title)}" 
                  style="width: 100%; max-height: 280px; object-fit: contain; border-radius: 10px; border: 1px solid var(--border-accent); background: #070b12;" 
                  onload="document.getElementById('modalImgContainer').style.display='block'"
-                 onerror="this.onerror=null; this.src='assets/projects/images/${key.replace('_', '-')}.png'; this.onload=function(){document.getElementById('modalImgContainer').style.display='block';}">
+                 onerror="this.onerror=null; this.src='assets/projects/${key.replace('_', '-')}.png'; this.onload=function(){document.getElementById('modalImgContainer').style.display='block';}">
         </div>
     `;
 
