@@ -2601,6 +2601,10 @@ body:hover .cursor-glow {
         flex-direction: column;
         padding: 24px;
         gap: 4px;
+        max-height: calc(100dvh - var(--nav-height));
+        overflow-y: auto;
+        visibility: hidden;
+        pointer-events: none;
         transform: translateY(-100%);
         opacity: 0;
         transition: var(--transition);
@@ -2608,6 +2612,8 @@ body:hover .cursor-glow {
     }
 
     .nav-links.active {
+        visibility: visible;
+        pointer-events: auto;
         transform: translateY(0);
         opacity: 1;
     }

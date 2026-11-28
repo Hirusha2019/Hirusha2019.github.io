@@ -112,6 +112,7 @@ window.addEventListener('scroll', () => {
 // Mobile toggle
 navToggle.addEventListener('click', () => {
     navToggle.classList.toggle('active');
+    navToggle.setAttribute('aria-expanded', String(navToggle.classList.contains('active')));
     navLinks.classList.toggle('active');
 });
 
@@ -119,6 +120,7 @@ navToggle.addEventListener('click', () => {
 navLinks.querySelectorAll('.nav-link').forEach(link => {
     link.addEventListener('click', () => {
         navToggle.classList.remove('active');
+        navToggle.setAttribute('aria-expanded', 'false');
         navLinks.classList.remove('active');
     });
 });
@@ -912,7 +914,7 @@ const terminalCommands = {
               <span class="text-green">Industrial Training Availability:</span> January 4, 2027 – July 2027 (6 Months)<br>
             • <b>G.C.E. Advanced Level (2022):</b> Physical Science Stream (3 C Passes: Combined Mathematics, Physics, Chemistry)<br>
               WP/KE/Henegama Central College<br>
-            • <b>G.C.E. Ordinary Level (2019):</b> 8 A passes, 1 C pass<br>
+            • <b>G.C.E. Ordinary Level (2019)</b><br>
               WP/KE/Henegama Central College
         </div>
     `,

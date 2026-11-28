@@ -90,11 +90,13 @@ const navLinks = document.getElementById('navLinks');
 if (navToggle && navLinks) {
     navToggle.addEventListener('click', () => {
         navToggle.classList.toggle('active');
+        navToggle.setAttribute('aria-expanded', String(navToggle.classList.contains('active')));
         navLinks.classList.toggle('active');
     });
     document.querySelectorAll('.nav-link').forEach(link => {
         link.addEventListener('click', () => {
             navToggle.classList.remove('active');
+            navToggle.setAttribute('aria-expanded', 'false');
             navLinks.classList.remove('active');
         });
     });
