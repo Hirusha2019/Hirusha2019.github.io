@@ -49,8 +49,29 @@
     ],
     "githubUrl": "https://github.com/Hirusha2019/soil-nutrition-mapping-robot",
     "liveUrl": "",
-    "image": "assets/projects/soil-rover.jpg",
-    "video": "assets/projects/soil-rover.mp4",
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/soil-nutrition-mapping-robot/main/src/final%20look.jpg",
+        "caption": "Final Look"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/soil-nutrition-mapping-robot/main/src/final%20finished.jpg",
+        "caption": "Final Finished"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/soil-nutrition-mapping-robot/main/src/all%20attached.jpg",
+        "caption": "All Attached"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/soil-nutrition-mapping-robot/main/src/main%20controller%20board.jpg",
+        "caption": "Main Controller Board"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/soil-nutrition-mapping-robot/main/src/motor%20driver%20board.jpg",
+        "caption": "Motor Driver Board"
+      }
+    ],
+    "videos": [],
     "demoNote": "Mechanism simulation and automated sensor insertion test bench recording."
   },
   {
@@ -75,8 +96,29 @@
     ],
     "githubUrl": "https://github.com/Hirusha2019/agricultural-robot-prototype-INCO",
     "liveUrl": "",
-    "image": "assets/projects/agri-robot.jpg",
-    "video": "assets/projects/agri-robot.mp4",
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/agricultural-robot-prototype-INCO/main/src/Agribot%201.jpg",
+        "caption": "Agribot 1"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/agricultural-robot-prototype-INCO/main/src/Agribot%202.jpg",
+        "caption": "Agribot 2"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/agricultural-robot-prototype-INCO/main/src/Remote%20Front.jpg",
+        "caption": "Remote Front"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/agricultural-robot-prototype-INCO/main/src/Remote%20Back.jpg",
+        "caption": "Remote Back"
+      }
+    ],
+    "videos": [
+      "https://raw.githubusercontent.com/Hirusha2019/agricultural-robot-prototype-INCO/main/src/Agribot.mp4",
+      "https://raw.githubusercontent.com/Hirusha2019/agricultural-robot-prototype-INCO/main/src/Remote.mp4",
+      "https://raw.githubusercontent.com/Hirusha2019/agricultural-robot-prototype-INCO/main/src/Working%20Principle.mp4"
+    ],
     "demoNote": "Field testing video demonstrating autonomous seed dispensing and remote override."
   },
   {
@@ -103,8 +145,37 @@
     ],
     "githubUrl": "https://github.com/Hirusha2019/weather-station",
     "liveUrl": "https://hirusha-weatherstation.web.app/",
-    "image": "assets/projects/weather-station.jpg",
-    "video": "assets/projects/weather-station.mp4",
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/weather-station/main/src/final%20look.jpg",
+        "caption": "Final Look"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/weather-station/main/src/windwane%20finished.jpg",
+        "caption": "Wind Vane Finished"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/weather-station/main/src/in%20enclousure.jpg",
+        "caption": "In Enclosure"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/weather-station/main/src/iwith%20power%20supply.jpg",
+        "caption": "With Power Supply"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/weather-station/main/src/dot%20board%20front.jpg",
+        "caption": "Dot Board Front"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/weather-station/main/src/dot%20board%20back.jpg",
+        "caption": "Dot Board Back"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/Hirusha2019/weather-station/main/src/bradboard%20version.jpg",
+        "caption": "Breadboard Version"
+      }
+    ],
+    "videos": [],
     "demoNote": "Live web dashboard deployed and accessible at hirusha-weatherstation.web.app. Real-time telemetry stream synchronized with ESP32 sensor readings."
   },
   {
