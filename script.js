@@ -651,8 +651,8 @@ function renderModal() {
         </tr>
     `).join('');
 
-    const imgSource = data.image || `assets/projects/${key.replace('_', '-')}.jpg`;
-    const videoSource = data.video || `assets/projects/${key.replace('_', '-')}.mp4`;
+    const imgSource = data.image || `assets/projects/images/${key.replace('_', '-')}.jpg`;
+    const videoSource = data.video || `assets/projects/videos/${key.replace('_', '-')}.mp4`;
     const ytEmbed = getYouTubeEmbedUrl(videoSource);
 
     let mediaShowcaseHtml = '';
@@ -680,7 +680,7 @@ function renderModal() {
                  alt="${escapeHtml(data.title)}" 
                  style="width: 100%; max-height: 280px; object-fit: contain; border-radius: 10px; border: 1px solid var(--border-accent); background: #070b12;" 
                  onload="document.getElementById('modalImgContainer').style.display='block'"
-                 onerror="this.onerror=null; this.src='assets/projects/${key.replace('_', '-')}.png'; this.onload=function(){document.getElementById('modalImgContainer').style.display='block';}">
+                 onerror="this.onerror=null; this.src='assets/projects/images/${key.replace('_', '-')}.png'; this.onload=function(){document.getElementById('modalImgContainer').style.display='block';}">
         </div>
     `;
 
