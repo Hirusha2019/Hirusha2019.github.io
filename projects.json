@@ -1,0 +1,162 @@
+[
+  {
+    "id": "greenhouse",
+    "title": "Eco Smart Greenhouse",
+    "context": "Team Project – 2nd Place, Vertex 2025 Inter-University Innovation Competition",
+    "role": "My role: firmware and wiring",
+    "category": "iot awards",
+    "badge": "2nd Place, Vertex 2025 | Team Project",
+    "description": "Automated greenhouse system automating environmental control, irrigation, ventilation, misting, and grow lighting with real-time Firebase telemetry and edge AI vision.",
+    "highlights": [
+      "Built ESP32 control firmware and wired sensor/actuator interfaces to automate greenhouse irrigation, ventilation, misting, and grow lighting.",
+      "Logged DHT11, soil moisture, and light data to Google Firebase for real-time monitoring and team alert integration.",
+      "Awarded 2nd Place at Vertex 2025 Inter-University Innovation Competition."
+    ],
+    "tech": [
+      "ESP32",
+      "Google Firebase",
+      "Edge Impulse",
+      "DHT11",
+      "Relay Control",
+      "SolidWorks"
+    ],
+    "githubUrl": "https://github.com/Hirusha2019",
+    "liveUrl": "",
+    "image": "assets/projects/greenhouse.jpg",
+    "video": "assets/projects/greenhouse.mp4",
+    "demoNote": "Live presentation video and system testing clips recorded at Vertex 2025."
+  },
+  {
+    "id": "soil_rover",
+    "title": "Autonomous Soil Nutrition Mapping Rover",
+    "context": "Team Project – University Final Project",
+    "role": "My role: firmware and wiring",
+    "category": "robotics iot",
+    "badge": "University Final Project | Team Project",
+    "description": "Agricultural rover with dual-MCU architecture (ESP32 & Arduino Nano) coordinating rover motion with an automated SG90 rack-and-pinion soil probing actuator.",
+    "highlights": [
+      "Built a dual-MCU (ESP32 & Arduino Nano) UART state machine coordinating rover motion with an SG90 rack-and-pinion soil probing actuator.",
+      "Polled soil NPK (RS485 Modbus RTU) and capacitive moisture sensors with fail-safe SPI MicroSD CSV logging.",
+      "Added MPU9250 IMU heading stabilization, ultrasonic obstacle avoidance, and solar module charging."
+    ],
+    "tech": [
+      "ESP32",
+      "Arduino Nano",
+      "RS485 Modbus RTU",
+      "MPU9250 IMU",
+      "SPI MicroSD",
+      "Solar Charging"
+    ],
+    "githubUrl": "https://github.com/Hirusha2019",
+    "liveUrl": "",
+    "image": "assets/projects/soil-rover.jpg",
+    "video": "assets/projects/soil-rover.mp4",
+    "demoNote": "Mechanism simulation and automated sensor insertion test bench recording."
+  },
+  {
+    "id": "agri_robot",
+    "title": "Agricultural Robot Prototype (4WD Rocker-Bogie)",
+    "context": "Team Project – INCO 2026 Robotics Competition",
+    "role": "My role: firmware and wiring",
+    "category": "robotics awards",
+    "badge": "INCO 2026 Robotics Competition | Team Project",
+    "description": "ESP32 4WD rocker-bogie prototype with precision actuators for seed dispensing, fertilizer application, and watering, controlled via custom NRF24L01 remote.",
+    "highlights": [
+      "Built an ESP32 4WD rocker-bogie prototype with actuators for seed dispensing, fertilizer application, and watering.",
+      "Designed and built a custom NRF24L01 wireless remote controller for multi-channel motor and actuator teleoperation.",
+      "Engineered for rugged terrain navigation and precision agricultural automation."
+    ],
+    "tech": [
+      "ESP32",
+      "NRF24L01 (RF)",
+      "4WD Rocker-Bogie",
+      "Actuators",
+      "C/C++ (Embedded)"
+    ],
+    "githubUrl": "https://github.com/Hirusha2019/AgriRemote.git",
+    "liveUrl": "",
+    "image": "assets/projects/agri-robot.jpg",
+    "video": "assets/projects/agri-robot.mp4",
+    "demoNote": "Field testing video demonstrating autonomous seed dispensing and remote override."
+  },
+  {
+    "id": "weather_station",
+    "title": "Multi-Sensor IoT Weather Station",
+    "context": "Personal Project (In Development)",
+    "role": "Personal Project",
+    "category": "iot",
+    "badge": "Personal Project | In Development",
+    "description": "ESP32 weather monitor with SPI MicroSD CSV logging, 16×2 I2C LCD readout, Blynk IoT dashboard, custom KiCad PCB, and 3D-printed wind vane.",
+    "highlights": [
+      "Built an ESP32 weather monitor with SPI MicroSD CSV logging, 16×2 I2C LCD readout, and Blynk IoT dashboard.",
+      "Designed a custom sensor PCB in KiCad and fabricated it via ferric chloride (FeCl3) etching and through-hole soldering.",
+      "Modeled and 3D-printed a custom wind vane in SolidWorks for outdoor aerodynamic sensing.",
+      "Integrated Google Firebase web dashboard (hirusha-weatherstation.web.app) for real-time remote telemetry."
+    ],
+    "tech": [
+      "ESP32",
+      "KiCad PCB Design",
+      "SolidWorks 3D Printing",
+      "Blynk IoT",
+      "Google Firebase",
+      "SPI MicroSD"
+    ],
+    "githubUrl": "https://github.com/Hirusha2019/WeatherStation",
+    "liveUrl": "https://hirusha-weatherstation.web.app/",
+    "image": "assets/projects/weather-station.jpg",
+    "video": "assets/projects/weather-station.mp4",
+    "demoNote": "Live web dashboard deployed and accessible at hirusha-weatherstation.web.app. Real-time telemetry stream synchronized with ESP32 sensor readings."
+  },
+  {
+    "id": "robotic_arm",
+    "title": "4-DOF Robotic Arm – Dual Control System",
+    "context": "Personal Project",
+    "role": "Personal Project",
+    "category": "robotics iot",
+    "badge": "Personal Project",
+    "description": "4-DOF servo robotic arm with ESP32 firmware supporting dual control via web dashboard and analog joysticks.",
+    "highlights": [
+      "Built a 4-DOF servo robotic arm with ESP32 firmware supporting dual control via web dashboard and analog joysticks.",
+      "Implemented forward kinematics mapped to joint angle constraints in custom C++ firmware.",
+      "Engineered dedicated 5V power regulation circuitry to prevent brownout during multi-servo actuation."
+    ],
+    "tech": [
+      "ESP32",
+      "C++ Firmware",
+      "Servo Actuation",
+      "Web Dashboard",
+      "Analog Joysticks"
+    ],
+    "githubUrl": "https://github.com/Hirusha2019",
+    "liveUrl": "",
+    "image": "assets/projects/robotic-arm.jpg",
+    "video": "assets/projects/robotic-arm.mp4",
+    "demoNote": "Video clip demonstrating pick-and-place precision and web slider response."
+  },
+  {
+    "id": "obstacle_car",
+    "title": "4-Wheel Wireless Obstacle-Avoiding Robot",
+    "context": "Personal Project",
+    "role": "Personal Project",
+    "category": "robotics",
+    "badge": "Personal Project",
+    "description": "Arduino 4WD robot with ultrasonic obstacle avoidance and a custom wireless remote controller.",
+    "highlights": [
+      "Built an Arduino 4WD robot with ultrasonic obstacle avoidance and a custom wireless remote controller.",
+      "Programmed pan-servo look-ahead sonar scanning to eliminate corner-trapping deadlocks.",
+      "Integrated dual H-bridge motor driver with dynamic PWM turning control."
+    ],
+    "tech": [
+      "Arduino (ATmega328P)",
+      "Ultrasonic Ranging",
+      "Motor Driver (L298N)",
+      "Wireless Remote",
+      "C/C++"
+    ],
+    "githubUrl": "https://github.com/Hirusha2019",
+    "liveUrl": "",
+    "image": "assets/projects/obstacle-car.jpg",
+    "video": "assets/projects/obstacle-car.mp4",
+    "demoNote": "Demonstration video of autonomous obstacle steering and manual override."
+  }
+]
