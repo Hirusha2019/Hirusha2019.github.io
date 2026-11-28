@@ -23,7 +23,7 @@
     "githubUrl": "https://github.com/Hirusha2019/greenhouse-vertex",
     "liveUrl": "",
     "image": "https://raw.githubusercontent.com/Hirusha2019/greenhouse-vertex/main/src/greenhouse.jpg",
-    "video": "assets/projects/greenhouse.mp4",
+    "video": "",
     "demoNote": "Live presentation video and system testing clips recorded at Vertex 2025."
   },
   {
@@ -200,8 +200,8 @@
     ],
     "githubUrl": "https://github.com/Hirusha2019",
     "liveUrl": "",
-    "image": "assets/projects/robotic-arm.jpg",
-    "video": "assets/projects/robotic-arm.mp4",
+    "image": "",
+    "video": "",
     "demoNote": "Video clip demonstrating pick-and-place precision and web slider response."
   },
   {
@@ -226,8 +226,8 @@
     ],
     "githubUrl": "https://github.com/Hirusha2019",
     "liveUrl": "",
-    "image": "assets/projects/obstacle-car.jpg",
-    "video": "assets/projects/obstacle-car.mp4",
+    "image": "",
+    "video": "",
     "demoNote": "Demonstration video of autonomous obstacle steering and manual override."
   }
 ]

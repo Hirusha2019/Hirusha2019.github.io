@@ -117,7 +117,7 @@ navToggle.addEventListener('click', () => {
 });
 
 // Close mobile menu on link click
-navLinks.querySelectorAll('.nav-link').forEach(link => {
+navLinks.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => {
         navToggle.classList.remove('active');
         navToggle.setAttribute('aria-expanded', 'false');
@@ -269,7 +269,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
+        const target = document.getElementById(this.getAttribute('href').slice(1));
         if (target) {
             target.scrollIntoView({ behavior: 'smooth' });
         }
@@ -579,8 +579,8 @@ function applyProjectsData(projects) {
         if (p.badge) projectData[p.id].badge = p.badge;
         if (p.githubUrl) projectData[p.id].repo = p.githubUrl;
         if (p.liveUrl !== undefined) projectData[p.id].liveUrl = p.liveUrl;
-        if (p.image) projectData[p.id].image = p.image;
-        if (p.video) projectData[p.id].video = p.video;
+        projectData[p.id].image = p.image || (typeof p.images?.[0] === 'string' ? p.images[0] : p.images?.[0]?.src) || '';
+        projectData[p.id].video = p.video || (typeof p.videos?.[0] === 'string' ? p.videos[0] : p.videos?.[0]?.src) || '';
         if (p.demoNote) projectData[p.id].demoNote = p.demoNote;
         if (p.architecture) projectData[p.id].architecture = p.architecture;
         if (p.specs) projectData[p.id].specs = p.specs;
@@ -605,7 +605,7 @@ function applyProjectsData(projects) {
                         contextEl.insertAdjacentElement('afterend', roleEl);
                     }
                 }
-                roleEl.innerHTML = `<i class="fas fa-user-cog"></i> ${p.role}`;
+                roleEl.innerHTML = `<i class="fas fa-user-cog"></i> ${escapeHtml(p.role)}`;
             }
 
             const descEl = card.querySelector('.project-description');
@@ -613,12 +613,12 @@ function applyProjectsData(projects) {
 
             const highlightsEl = card.querySelector('.project-highlights');
             if (highlightsEl && Array.isArray(p.highlights)) {
-                highlightsEl.innerHTML = p.highlights.map(h => `<li>${h}</li>`).join('');
+                highlightsEl.innerHTML = p.highlights.map(h => `<li>${escapeHtml(h)}</li>`).join('');
             }
 
             const techEl = card.querySelector('.project-tech');
             if (techEl && Array.isArray(p.tech)) {
-                techEl.innerHTML = p.tech.map(t => `<span>${t}</span>`).join('');
+                techEl.innerHTML = p.tech.map(t => `<span>${escapeHtml(t)}</span>`).join('');
             }
 
             const githubBtn = card.querySelector('.project-links a.project-btn');
@@ -653,8 +653,8 @@ function renderModal() {
         </tr>
     `).join('');
 
-    const imgSource = data.image || `assets/projects/${key.replace('_', '-')}.jpg`;
-    const videoSource = data.video || `assets/projects/${key.replace('_', '-')}.mp4`;
+    const imgSource = data.image || '';
+    const videoSource = data.video || '';
     const ytEmbed = getYouTubeEmbedUrl(videoSource);
 
     let mediaShowcaseHtml = '';
@@ -664,11 +664,11 @@ function renderModal() {
                 <iframe src="${ytEmbed}" title="${escapeHtml(data.title)}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position: absolute; top:0; left:0; width: 100%; height: 100%;"></iframe>
             </div>
         `;
-    } else {
+    } else if (videoSource) {
         mediaShowcaseHtml += `
             <div style="margin-bottom: 12px; display: none;" id="modalVideoContainer">
-                <video id="modalProjectVideo" controls playsinline 
-                       style="width: 100%; max-height: 280px; border-radius: 10px; border: 1px solid var(--border-accent); background: #000;" 
+                <video id="modalProjectVideo" controls playsinline
+                       style="width: 100%; max-height: 280px; border-radius: 10px; border: 1px solid var(--border-accent); background: #000;"
                        oncanplay="document.getElementById('modalVideoContainer').style.display='block'">
                     <source src="${videoSource}" type="video/mp4">
                 </video>
@@ -676,15 +676,17 @@ function renderModal() {
         `;
     }
 
-    mediaShowcaseHtml += `
+    if (imgSource) mediaShowcaseHtml += `
         <div style="margin-bottom: 12px; display: none;" id="modalImgContainer">
-            <img id="modalProjectImg" src="${imgSource}" 
-                 alt="${escapeHtml(data.title)}" 
-                 style="width: 100%; max-height: 280px; object-fit: contain; border-radius: 10px; border: 1px solid var(--border-accent); background: #070b12;" 
+            <img id="modalProjectImg" src="${imgSource}"
+                 alt="${escapeHtml(data.title)}"
+                 style="width: 100%; max-height: 280px; object-fit: contain; border-radius: 10px; border: 1px solid var(--border-accent); background: #070b12;"
                  onload="document.getElementById('modalImgContainer').style.display='block'"
-                 onerror="this.onerror=null; this.src='assets/projects/${key.replace('_', '-')}.png'; this.onload=function(){document.getElementById('modalImgContainer').style.display='block';}">
+                 onerror="this.closest('#modalImgContainer').remove()">
         </div>
     `;
+
+    if (!imgSource && !videoSource) mediaShowcaseHtml = '<p>No photos or videos are available for this project yet.</p>';
 
     let bodyHtml = `
         <div class="tab-pane ${currentModalTab === 'arch' ? 'active' : ''}" id="tab-arch">
@@ -711,7 +713,7 @@ function renderModal() {
         <div class="tab-pane ${currentModalTab === 'demo' ? 'active' : ''}" id="tab-demo">
             <div class="modal-section">
                 <h4><i class="fas fa-video"></i> Visual Proof & Field Testing</h4>
-                
+
                 <!-- Dynamic Image & Video Showcase -->
                 <div class="modal-media-showcase" style="margin-bottom: 16px;">
                     ${mediaShowcaseHtml}
@@ -805,6 +807,7 @@ function closeProjectModal() {
     if (!modal) return;
     modal.classList.remove('active');
     modal.setAttribute('aria-hidden', 'true');
+    document.getElementById('modalBody').replaceChildren();
     document.body.style.overflow = '';
 }
 
@@ -1015,7 +1018,8 @@ if (terminalInput) {
     });
 
     if (interactiveTerminal) {
-        interactiveTerminal.addEventListener('click', () => {
+        interactiveTerminal.addEventListener('click', (event) => {
+            if (event.target.closest('a, button, input')) return;
             terminalInput.focus();
         });
     }
@@ -1080,7 +1084,7 @@ function applyTheme(themeName) {
         dot.classList.toggle('active', dot.getAttribute('data-theme') === themeName);
     });
 
-    localStorage.setItem('hn-theme', themeName);
+    try { localStorage.setItem('hn-theme', themeName); } catch {}
 }
 
 themeDots.forEach(dot => {
@@ -1091,7 +1095,7 @@ themeDots.forEach(dot => {
 });
 
 // Load saved theme preference
-const savedTheme = localStorage.getItem('hn-theme') || 'cyan';
+const savedTheme = readSavedTheme();
 applyTheme(savedTheme);
 
 // ===========================

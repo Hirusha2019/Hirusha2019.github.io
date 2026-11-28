@@ -2979,3 +2979,19 @@ body:hover .cursor-glow {
         grid-template-columns: 1fr;
     }
 }
+
+/* Keep the photo and both navigation buttons inside narrow screens. */
+@media (max-width: 768px) {
+    .lightbox-content { width: 100%; max-width: 100%; gap: 8px; }
+    .lightbox-img-wrap { flex: 1; min-width: 0; }
+    .lightbox-img-wrap img { max-width: 100%; }
+}
+.gallery-photo-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+@media (max-width: 480px) {
+    .hero-content, .hero-visual, .reference-card, .reference-info { min-width: 0; }
+    .hero-badge { max-width: 100%; }
+    .hero-stats { gap: 12px; flex-wrap: wrap; }
+    .reference-card { padding: 20px; gap: 12px; }
+    .reference-info { overflow-wrap: anywhere; }
+}

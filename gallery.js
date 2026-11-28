@@ -66,11 +66,11 @@ if (cursorGlow) {
 }
 
 const themeDots = document.querySelectorAll('.theme-dot');
-const savedTheme = localStorage.getItem('portfolio_theme') || 'cyan';
+const savedTheme = readSavedTheme();
 
 function applyTheme(theme) {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('portfolio_theme', theme);
+    try { localStorage.setItem('hn-theme', theme); } catch {}
     themeDots.forEach(dot => {
         dot.classList.toggle('active', dot.getAttribute('data-theme') === theme);
     });
@@ -93,7 +93,7 @@ if (navToggle && navLinks) {
         navToggle.setAttribute('aria-expanded', String(navToggle.classList.contains('active')));
         navLinks.classList.toggle('active');
     });
-    document.querySelectorAll('.nav-link').forEach(link => {
+    navLinks.querySelectorAll('a').forEach(link => {
         link.addEventListener('click', () => {
             navToggle.classList.remove('active');
             navToggle.setAttribute('aria-expanded', 'false');
@@ -177,6 +177,7 @@ function applyGalleryFilters() {
         const projectKey = block.getAttribute('data-project-key');
         const matchesProject = activeProjectFilter === 'all' || projectKey === activeProjectFilter;
         block.style.display = matchesProject ? 'block' : 'none';
+        block.querySelectorAll('video').forEach(video => video.pause());
 
         if (matchesProject) {
             const items = block.querySelectorAll('.gallery-media-item');
@@ -352,6 +353,7 @@ async function initGallery() {
                     </div>
                 </div>
                 <div class="gallery-media-grid"></div>
+                <p class="gallery-empty-state" role="status" style="display: none">No media available for this filter.</p>
             `;
 
             const grid = block.querySelector('.gallery-media-grid');
@@ -362,6 +364,15 @@ async function initGallery() {
                 const item = document.createElement('div');
                 item.className = 'gallery-media-item gallery-photo-item';
                 item.setAttribute('data-media-type', 'image');
+                item.tabIndex = 0;
+                item.setAttribute('role', 'button');
+                item.setAttribute('aria-label', `View photo: ${caption}`);
+                item.addEventListener('keydown', event => {
+                    if (event.key === 'Enter' || event.key === ' ') {
+                        event.preventDefault();
+                        openLightbox(img.src, caption);
+                    }
+                });
                 item.setAttribute('data-caption', caption);
 
                 const img = document.createElement('img');

@@ -258,7 +258,7 @@
                             </div>
                             <div class="terminal-line terminal-input-line">
                                 <span class="prompt">$</span>
-                                <input type="text" id="terminalInput" class="terminal-input" autocomplete="off"
+                                <input type="text" id="terminalInput" aria-label="Terminal command" class="terminal-input" autocomplete="off"
                                     spellcheck="false" placeholder="type a command (e.g. 'projects')...">
                             </div>
                         </div>
@@ -395,8 +395,6 @@
                 <!-- Project 1: Eco Smart Greenhouse (Award Winner) -->
                 <div class="project-card" data-category="iot awards" data-project-key="greenhouse" data-tilt data-aos>
                     <div class="project-media">
-                        <img src="assets/projects/greenhouse.jpg" alt="Eco Smart Greenhouse" class="project-img"
-                            onerror="this.remove()">
                         <div class="hardware-hud hud-greenhouse">
                             <div class="hud-top">
                                 <span class="hud-status live"><span class="hud-dot"></span> LIVE SENSING</span>
@@ -468,8 +466,6 @@
                 <!-- Project 2: Autonomous Soil Mapping Rover -->
                 <div class="project-card" data-category="robotics iot" data-project-key="soil_rover" data-tilt data-aos>
                     <div class="project-media">
-                        <img src="assets/projects/soil-rover.jpg" alt="Autonomous Soil Mapping Rover"
-                            class="project-img" onerror="this.remove()">
                         <div class="hardware-hud hud-soil">
                             <div class="hud-top">
                                 <span class="hud-status active"><span class="hud-dot"></span> DUAL MCU INTERCOMM</span>
@@ -533,8 +529,6 @@
                 <div class="project-card" data-category="robotics awards" data-project-key="agri_robot" data-tilt
                     data-aos>
                     <div class="project-media">
-                        <img src="assets/projects/agri-robot.jpg" alt="Autonomous Agricultural Robot"
-                            class="project-img" onerror="this.remove()">
                         <div class="hardware-hud hud-agri">
                             <div class="hud-top">
                                 <span class="hud-status active"><span class="hud-dot"></span> NAV: DEAD-RECKONING</span>
@@ -591,8 +585,6 @@
                 <!-- Project 4: Multi-Sensor IoT Weather Station -->
                 <div class="project-card" data-category="iot" data-project-key="weather_station" data-tilt data-aos>
                     <div class="project-media">
-                        <img src="assets/projects/weather-station.jpg" alt="IoT Weather Station" class="project-img"
-                            onerror="this.remove()">
                         <div class="hardware-hud hud-weather">
                             <div class="hud-top">
                                 <span class="hud-status live"><span class="hud-dot"></span> 16x2 LCD SIMULATOR</span>
@@ -655,8 +647,6 @@
                 <div class="project-card" data-category="robotics iot" data-project-key="robotic_arm" data-tilt
                     data-aos>
                     <div class="project-media">
-                        <img src="assets/projects/robotic-arm.jpg" alt="4-DOF Robotic Arm" class="project-img"
-                            onerror="this.remove()">
                         <div class="hardware-hud hud-arm">
                             <div class="hud-top">
                                 <span class="hud-status active"><span class="hud-dot"></span> KINEMATICS
@@ -717,8 +707,6 @@
                 <!-- Project 6: Obstacle Avoiding Robot -->
                 <div class="project-card" data-category="robotics" data-project-key="obstacle_car" data-tilt data-aos>
                     <div class="project-media">
-                        <img src="assets/projects/obstacle-car.jpg" alt="Obstacle Avoiding Robot" class="project-img"
-                            onerror="this.remove()">
                         <div class="hardware-hud hud-car">
                             <div class="hud-top">
                                 <span class="hud-status active"><span class="hud-dot"></span> SONAR SENSING</span>
@@ -1057,6 +1045,7 @@
         <i class="fas fa-rocket"></i>
     </button>
 
+    <script src="shared.js"></script>
     <script src="script.js"></script>
 </body>
 
