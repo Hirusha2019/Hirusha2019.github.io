@@ -22,7 +22,7 @@
     ],
     "githubUrl": "https://github.com/Hirusha2019/greenhouse-vertex",
     "liveUrl": "",
-    "image": "assets/projects/greenhouse.jpg",
+    "image": "https://raw.githubusercontent.com/Hirusha2019/greenhouse-vertex/main/src/greenhouse.jpg",
     "video": "assets/projects/greenhouse.mp4",
     "demoNote": "Live presentation video and system testing clips recorded at Vertex 2025."
   },
