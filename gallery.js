@@ -350,10 +350,6 @@ async function initGallery() {
                     </div>
                 </div>
                 <div class="gallery-media-grid"></div>
-                <div class="gallery-empty-state" style="display: none;">
-                    <i class="fas fa-photo-film"></i>
-                    <span>No photos or videos added for this project yet. Add files to <code>assets/projects/images/</code> or <code>assets/projects/videos/</code> and list them in <code>projects.json</code>.</span>
-                </div>
             `;
 
             const grid = block.querySelector('.gallery-media-grid');
