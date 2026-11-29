@@ -275,6 +275,10 @@
       {
         "src": "assets/projects/images/stevenson screen pcb.png",
         "caption": "Stevenson Screen Sensor Mounting PCB — KiCad 3D View"
+      },
+      {
+        "src": "assets/projects/images/stevenson-screen-pcb-component-side.png",
+        "caption": "Stevenson Screen Sensor Mounting PCB — Component-Side 3D View"
       }
     ],
     "videos": [],
