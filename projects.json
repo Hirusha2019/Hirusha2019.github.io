@@ -236,7 +236,7 @@
     "context": "KiCad PCB Design – Light-Activated Relay Switch",
     "category": "electronics kicad",
     "badge": "KiCad Project | PCB Design",
-    "description": "A light-activated relay switch with an adjustable brightness threshold for automatic load control. It uses a two-stage BC547 transistor driver, capacitor filtering to reduce false switching, and a flyback-protected FINDER relay with a status LED and screw-terminal output.",
+    "description": "A light-activated relay switch with an adjustable brightness threshold for automatic load control. It uses a two-stage BC547 transistor driver, capacitor filtering to reduce false switching, and a flyback-protected relay with a status LED and screw-terminal output.",
     "tech": [
       "KiCad PCB Design",
       "Light Sensor",
