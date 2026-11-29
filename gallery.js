@@ -175,7 +175,9 @@ function applyGalleryFilters() {
     const blocks = document.querySelectorAll('.gallery-project-block');
     blocks.forEach(block => {
         const projectKey = block.getAttribute('data-project-key');
-        const matchesProject = activeProjectFilter === 'all' || projectKey === activeProjectFilter;
+        const matchesProject = activeProjectFilter === 'all'
+            || (activeProjectFilter === 'kicad' && block.dataset.kicad === 'true')
+            || projectKey === activeProjectFilter;
         block.style.display = matchesProject ? 'block' : 'none';
         block.querySelectorAll('video').forEach(video => video.pause());
 
@@ -321,6 +323,7 @@ async function initGallery() {
             const block = document.createElement('article');
             block.className = 'gallery-project-block';
             block.setAttribute('data-project-key', p.id);
+            block.dataset.kicad = String((p.tech || []).some(tech => /kicad/i.test(tech)));
 
             const roleHtml = p.role
                 ? `<span class="project-role-badge"><i class="fas fa-user-cog"></i> ${escapeHtml(p.role)}</span>`
