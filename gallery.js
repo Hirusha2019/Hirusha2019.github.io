@@ -325,7 +325,7 @@ async function initGallery() {
             const block = document.createElement('article');
             block.className = 'gallery-project-block';
             block.setAttribute('data-project-key', p.id);
-            block.dataset.kicad = String((p.tech || []).some(tech => /kicad/i.test(tech)));
+            block.dataset.kicad = String((p.category || '').split(/\s+/).includes('kicad'));
 
             const roleHtml = p.role
                 ? `<span class="project-role-badge"><i class="fas fa-user-cog"></i> ${escapeHtml(p.role)}</span>`
