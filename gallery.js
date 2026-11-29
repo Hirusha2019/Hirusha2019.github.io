@@ -285,6 +285,8 @@ async function initGallery() {
         // Build project filter pills
         if (projectFiltersEl) {
             projects.forEach(p => {
+                // Dedicated KiCad designs belong to the grouped KiCad tab.
+                if ((p.category || '').split(/\s+/).includes('kicad')) return;
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.className = 'filter-btn';
@@ -465,7 +467,11 @@ async function initGallery() {
         const params = new URLSearchParams(window.location.search);
         const requestedProject = params.get('project');
         if (requestedProject && projectFiltersEl) {
-            const targetBtn = projectFiltersEl.querySelector(`.filter-btn[data-project="${requestedProject}"]`);
+            const requestedData = projects.find(project => project.id === requestedProject);
+            const filterKey = (requestedData?.category || '').split(/\s+/).includes('kicad')
+                ? 'kicad' : requestedProject;
+            const targetBtn = Array.from(projectFiltersEl.querySelectorAll('.filter-btn'))
+                .find(button => button.dataset.project === filterKey);
             if (targetBtn) targetBtn.click();
         }
     } catch (err) {
