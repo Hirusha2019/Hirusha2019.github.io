@@ -229,5 +229,31 @@
     "image": "",
     "video": "",
     "demoNote": "Demonstration video of autonomous obstacle steering and manual override."
+  },
+  {
+    "id": "light_sensor_circuit",
+    "title": "Light Sensor Circuit",
+    "context": "KiCad PCB Design – Light-Activated Relay Switch",
+    "category": "electronics kicad",
+    "badge": "KiCad Project | PCB Design",
+    "description": "An automated, light-activated relay switch designed to control external electrical loads based on ambient brightness. A voltage divider with a 100kΩ potentiometer (RV1) sets the trigger threshold. Changes in light levels are amplified through a two-stage BC547 NPN transistor driver and stabilized by a 220µF capacitor (C1) to prevent false switching. Once triggered, the circuit energizes a FINDER-36.11 mechanical relay (K2), protected by a 1N4001 flyback diode (D1) and paired with a status LED (D2), to switch an external device via a 3-pin screw terminal (J2).",
+    "tech": [
+      "KiCad PCB Design",
+      "Light Sensor",
+      "BC547 NPN Transistors",
+      "100kΩ Potentiometer",
+      "220µF Capacitor",
+      "FINDER-36.11 Relay",
+      "1N4001 Flyback Diode"
+    ],
+    "images": [
+      {
+        "src": "assets/projects/images/light sensor circuit pcb.png",
+        "caption": "Light Sensor Circuit — KiCad 3D PCB View"
+      }
+    ],
+    "videos": [],
+    "githubUrl": "",
+    "liveUrl": ""
   }
 ]
