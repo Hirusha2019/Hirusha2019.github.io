@@ -255,5 +255,30 @@
     "videos": [],
     "githubUrl": "",
     "liveUrl": ""
+  },
+  {
+    "id": "stevenson_screen_pcb",
+    "title": "Stevenson Screen Sensor Mounting PCB",
+    "context": "KiCad PCB Design – Weather Station Sensor Board",
+    "category": "electronics kicad",
+    "badge": "KiCad Project | Sensor Mounting PCB",
+    "description": "A compact PCB designed to mount BMP280 and SGP41 sensor modules inside a Stevenson screen. It brings their power and I²C connections to a shared header for neat wiring to the weather station controller, with four mounting holes for secure installation.",
+    "tech": [
+      "KiCad PCB Design",
+      "Sensor Mounting",
+      "BMP280",
+      "SGP41",
+      "I²C",
+      "Weather Station"
+    ],
+    "images": [
+      {
+        "src": "assets/projects/images/stevenson screen pcb.png",
+        "caption": "Stevenson Screen Sensor Mounting PCB — KiCad 3D View"
+      }
+    ],
+    "videos": [],
+    "githubUrl": "",
+    "liveUrl": ""
   }
 ]
